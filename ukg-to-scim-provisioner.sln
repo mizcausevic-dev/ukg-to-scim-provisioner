@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ukg-to-scim-provisioner", "ukg-to-scim-provisioner.csproj", "{14258991-8021-49F1-ACDB-29A35C7FF68D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ukg-to-scim-provisioner.Tests", "ukg-to-scim-provisioner.Tests\ukg-to-scim-provisioner.Tests.csproj", "{FFF3EDE5-D25C-46D2-8892-A1154C484AE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{14258991-8021-49F1-ACDB-29A35C7FF68D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14258991-8021-49F1-ACDB-29A35C7FF68D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14258991-8021-49F1-ACDB-29A35C7FF68D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14258991-8021-49F1-ACDB-29A35C7FF68D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFF3EDE5-D25C-46D2-8892-A1154C484AE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFF3EDE5-D25C-46D2-8892-A1154C484AE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFF3EDE5-D25C-46D2-8892-A1154C484AE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFF3EDE5-D25C-46D2-8892-A1154C484AE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

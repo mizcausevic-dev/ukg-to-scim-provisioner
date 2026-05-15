@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ukg_to_scim_provisioner</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="ukg-to-scim-provisioner.Tests\**\*.cs" />
+    <Content Remove="ukg-to-scim-provisioner.Tests\**" />
+    <EmbeddedResource Remove="ukg-to-scim-provisioner.Tests\**" />
+    <None Remove="ukg-to-scim-provisioner.Tests\**" />
+  </ItemGroup>
+
+</Project>
