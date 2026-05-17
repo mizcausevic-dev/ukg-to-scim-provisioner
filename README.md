@@ -45,7 +45,7 @@ HR lifecycle automation usually looks easy right up until transfer drift, rehire
 ## Run locally
 
 ```powershell
-Set-Location "C:\Users\chaus\dev\repos\ukg-to-scim-provisioner"
+cd ukg-to-scim-provisioner
 dotnet run
 ```
 
